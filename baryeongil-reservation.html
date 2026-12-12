@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>바연길 동아리방 입부 신청서 | 팝업 예약</title>
+<meta name="claude:search" content="웹툰 《바른연애 길잡이》 팝업스토어 ‘바연길 동아리방’의 시연용 예약 페이지. 날짜·시간·인원을 고르고 입부 신청서를 쓰면 부원증이 발급되는 모바일 예약 화면. 분홍 깅엄 배경과 종이 신청서 느낌. 대학 팀 프로젝트용 가상 예약 시안.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#F8D9E0;--bg2:#FBE9ED;--paper:#FFFDF8;--ink:#3B3042;--mute:#7A6D80;--rose:#B94560;--pink:#DE6B85;--sun:#F6D96B;--line:#E9DCCB;--ok:#3C8D6B;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2E2030;--bg2:#3A2A3D;--paper:#40324A;--ink:#F7ECEF;--mute:#BBA9C2;--rose:#FF9DB3;--pink:#F27C98;--sun:#F6D96B;--line:#5A4964;--ok:#7BD3A8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2E2030;--bg2:#3A2A3D;--paper:#40324A;--ink:#F7ECEF;--mute:#BBA9C2;--rose:#FF9DB3;--pink:#F27C98;--sun:#F6D96B;--line:#5A4964;--ok:#7BD3A8;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Noto Sans KR',sans-serif;color:var(--ink);background:var(--bg);
+background-image:linear-gradient(90deg,var(--bg2) 50%,transparent 50%),linear-gradient(var(--bg2) 50%,transparent 50%);background-size:56px 56px;background-attachment:fixed;line-height:1.6}
+html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.wrap{max-width:480px;margin:0 auto;padding:20px 16px 48px}
+.cover{min-height:calc(100svh - 40px);display:flex;flex-direction:column;justify-content:center;position:relative;padding:36px 0 12px}
+.cover-card{text-align:center;padding:30px 18px 24px}
+.pill{display:inline-block;background:var(--rose);color:#fff;font-family:'Jua';font-size:15px;padding:4px 18px;border-radius:99px}
+.slogan{font-family:'Jua';color:var(--rose);margin:12px 0 0;font-size:17px}
+.cover h1{font-family:'Jua';font-weight:400;color:var(--pink);font-size:clamp(52px,17vw,76px);line-height:1.05;margin:6px 0 8px}
+.rec{font-family:'Jua';font-size:24px;color:var(--rose);margin:0 0 10px}
+.when{font-size:14px;color:var(--mute);margin:0 0 20px}
+.cover .btn{display:block;text-decoration:none;text-align:center}
+.scrollhint{text-align:center;font-size:13px;color:var(--mute);margin:18px 0 0}
+.note{position:absolute;top:2px;right:6px;background:var(--sun);color:#5b4b13;font-family:'Jua';font-size:14px;line-height:1.3;padding:12px 14px;transform:rotate(7deg);box-shadow:2px 3px 0 rgba(0,0,0,.12);z-index:2}
+.form-mini{position:absolute;top:8px;left:-4px;width:78px;height:98px;background:var(--paper);border:2px solid var(--pink);border-radius:8px;transform:rotate(-9deg);padding:30px 10px 0;z-index:2}
+.form-mini::before{content:'입부 신청서';position:absolute;top:8px;left:0;right:0;text-align:center;font-family:'Jua';font-size:11px;color:var(--rose)}
+.form-mini i{display:block;height:2px;background:var(--line);margin-bottom:10px}
+.course{margin-top:22px}
+.course h2,.apply-title h2{font-family:'Jua';font-weight:400;font-size:24px;color:var(--rose);margin:0 0 2px}
+.course ol{list-style:none;margin:14px 0 0;padding:0;counter-reset:s}
+.course li{counter-increment:s;display:grid;grid-template-columns:30px 1fr auto;gap:0 10px;align-items:center;padding:10px 0;border-top:1.5px dashed var(--line)}
+.course li::before{content:counter(s);grid-row:span 2;width:28px;height:28px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;font-family:'Jua';font-size:15px}
+.course li b{font-weight:700;font-size:15px}.course li em{grid-row:span 2;font-style:normal;font-family:'Jua';color:var(--rose);font-size:17px}
+.course li span{font-size:13px;color:var(--mute);grid-column:2}
+.apply-title{text-align:center;margin:36px 0 14px}.apply-title h2{font-size:28px}.apply-title p{margin:0;font-size:14px;color:var(--mute)}
+#form{scroll-margin-top:12px}
+.title{font-family:'Jua',sans-serif;text-align:center;margin:8px 0 16px}
+.title small{display:block;font-family:'Noto Sans KR';font-size:13px;color:var(--rose);font-weight:700}
+.title h1{margin:2px 0;font-size:40px;line-height:1.15;color:var(--rose);font-weight:400}
+.title p{margin:0;font-family:'Noto Sans KR';font-size:14px;color:var(--mute)}
+.paper{background:var(--paper);border:2px solid var(--pink);border-radius:20px;padding:20px 16px;position:relative;box-shadow:0 0 0 6px color-mix(in srgb,var(--paper) 55%,transparent)}
+.paper::before,.paper::after{content:"";position:absolute;top:-9px;width:18px;height:18px;border-radius:50%}
+.paper::before{left:20px;background:var(--pink)}.paper::after{right:20px;background:var(--sun)}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0 0 6px;font-size:14px}
+.facts dt{color:var(--mute)}.facts dd{margin:0;font-weight:500}
+fieldset{border:0;border-top:1.5px dashed var(--line);margin:16px 0 0;padding:14px 0 0;min-width:0}
+legend{font-family:'Jua',sans-serif;font-size:18px;color:var(--rose);padding:0 8px 0 0;float:left;width:100%;margin-bottom:8px}
+fieldset>*:not(legend){clear:both}
+.grid{display:grid;gap:8px}.dates{grid-template-columns:repeat(4,1fr)}.times{grid-template-columns:repeat(3,1fr)}
+.chip{font:inherit;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:12px;padding:8px 4px;cursor:pointer;text-align:center;line-height:1.25;min-height:44px}
+.chip b{display:block;font-size:16px}.chip span{font-size:11px;color:var(--mute)}
+.chip[aria-pressed="true"]{background:var(--pink);border-color:var(--pink);color:#fff}
+.chip[aria-pressed="true"] span{color:#fff}
+.chip:disabled{opacity:.45;cursor:not-allowed;text-decoration:line-through}
+.hint{font-size:13px;color:var(--mute);margin:0}
+.stepper{display:flex;align-items:center;gap:16px}
+.stepper button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--pink);background:var(--paper);color:var(--rose);font-size:22px;cursor:pointer}
+.stepper output{font-family:'Jua';font-size:26px;min-width:2.5em;text-align:center}
+label.f{display:block;font-size:14px;font-weight:500;margin-bottom:10px}
+input[type=text],input[type=tel]{display:block;width:100%;margin-top:4px;font:inherit;font-size:16px;color:var(--ink);background:transparent;border:0;border-bottom:2px solid var(--line);padding:8px 2px;border-radius:0}
+input[type=text]:focus,input[type=tel]:focus{outline:0;border-color:var(--pink)}
+.err{color:var(--rose);font-size:12.5px;min-height:1.2em;display:block}
+.agree{display:flex;gap:8px;align-items:flex-start;font-size:13px;color:var(--mute)}
+.agree input{margin-top:5px;width:18px;height:18px;accent-color:var(--pink)}
+.sum{background:var(--bg2);border-radius:12px;padding:10px 12px;font-size:14px;margin-bottom:12px}
+.btn{width:100%;font:inherit;font-family:'Jua';font-size:20px;border:0;border-radius:14px;padding:14px;background:var(--rose);color:#fff;cursor:pointer;min-height:52px}
+.btn.alt{background:transparent;color:var(--rose);border:2px solid var(--rose);margin-top:10px}
+.demo{margin:14px 0 0;font-size:12.5px;color:var(--mute);text-align:center}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+#done{display:none}
+.card{background:var(--paper);border-radius:18px;border:2px solid var(--pink);overflow:hidden;margin:6px 0 16px;transform:rotate(-1.5deg);animation:pop .5s cubic-bezier(.2,1.4,.4,1)}
+.card header{background:var(--rose);color:#fff;padding:10px 16px;font-family:'Jua';font-size:19px;display:flex;justify-content:space-between}
+.card .body{padding:16px;display:grid;grid-template-columns:76px 1fr;gap:14px}
+.photo{aspect-ratio:3/4;border:2px dashed var(--line);border-radius:10px;display:grid;place-items:center;font-size:11px;color:var(--mute);text-align:center}
+.card h2{font-family:'Jua';font-size:30px;margin:0;font-weight:400;line-height:1.2}
+.card p{margin:2px 0;font-size:13.5px}
+.bars{height:26px;margin:0 16px 14px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 5px,var(--ink) 5px 6px,transparent 6px 10px)}
+@keyframes pop{from{transform:rotate(-6deg) scale(.85);opacity:0}}
+@media (prefers-reduced-motion:reduce){.card{animation:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="cover">
+<div class="note" aria-hidden="true">동아리<br>신입부원<br>모집중! ♡</div>
+<div class="form-mini" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="paper cover-card">
+<span class="pill">신입 부원 모집 공고</span>
+<p class="slogan">「계획대로 안 돼서 더 설레는」</p>
+<h1>바연길<br>동아리방</h1>
+<p class="rec">신입 부원 모집 중!</p>
+<p class="when">2027.04.19 ~ 04.30 · 성수동 연무장길</p>
+<a class="btn" href="#form">입부 신청하러 가기</a>
+</div>
+<p class="scrollhint">아래로 내리면 동아리방 안내가 나와요</p>
+</header>
+
+<section class="paper course" aria-label="동아리방 안내">
+<h2>신입 부원이 되어 보내는 60분</h2>
+<p class="hint">웹툰 《바른연애 길잡이》 속 동아리방을 그대로 옮겼어요.</p>
+<ol>
+<li><b>입장 · 도입 영상</b><span>입부 신청서를 쓰고 입장해요</span><em>5분</em></li>
+<li><b>익명 책</b><span>말하지 못한 마음을 남겨요</span><em>7분</em></li>
+<li><b>보드게임</b><span>계획대로 되지 않는 연애, 인생 길잡이</span><em>13분</em></li>
+<li><b>고백 장면 재현</b><span>웹툰 속 고백 장면을 직접 경험해요</span><em>10분</em></li>
+<li><b>비하인드 상영</b><span>웹툰 컷과 드라마 장면을 비교해요</span><em>10분</em></li>
+<li><b>포토존 · 굿즈존</b><span>동아리방에서의 추억을 간직해요</span><em>15분</em></li>
+</ol>
+</section>
+
+<div class="apply-title"><h2>입부 신청서</h2><p>날짜와 시간을 골라 팝업을 예약하세요.</p></div>
+
+<section id="form" class="paper" aria-label="입부 신청서">
+<dl class="facts">
+<dt>일시</dt><dd>2027.04.19 ~ 04.30</dd>
+<dt>장소</dt><dd>성수동 연무장길</dd>
+<dt>체험</dt><dd>회차당 60분 · 시간제 예약</dd>
+</dl>
+
+<fieldset><legend>1. 방문 날짜</legend>
+<div class="grid dates" id="dates"></div></fieldset>
+
+<fieldset><legend>2. 입장 시간</legend>
+<p class="hint" id="thint">먼저 방문 날짜를 골라 주세요.</p>
+<div class="grid times" id="times" hidden></div></fieldset>
+
+<fieldset><legend>3. 인원</legend>
+<div class="stepper"><button type="button" id="minus" aria-label="인원 줄이기">−</button><output id="cnt" aria-live="polite">1명</output><button type="button" id="plus" aria-label="인원 늘리기">+</button></div>
+<p class="hint">1회 최대 4명까지 신청할 수 있어요.</p></fieldset>
+
+<fieldset><legend>4. 신청자</legend>
+<label class="f">이름<input type="text" id="name" autocomplete="name" placeholder="예) 김바름"><span class="err" id="e-name"></span></label>
+<label class="f">휴대전화 번호<input type="tel" id="tel" autocomplete="tel" inputmode="numeric" placeholder="010-0000-0000"><span class="err" id="e-tel"></span></label>
+<label class="agree"><input type="checkbox" id="agree"><span>개인정보 수집·이용에 동의합니다. (이름, 휴대전화 번호 / 예약 확인용)</span></label>
+<span class="err" id="e-agree"></span></fieldset>
+
+<fieldset><legend>5. 신청 내용 확인</legend>
+<div class="sum" id="sum" aria-live="polite"></div>
+<button class="btn" type="button" id="submit">입부 신청 완료하기</button>
+<p class="demo">시연용 예약 페이지입니다. 입력한 정보는 어디에도 저장·전송되지 않으며 실제 예약은 확정되지 않습니다.</p></fieldset>
+</section>
+
+<section id="done" aria-live="polite">
+<div class="card">
+<header><span>바연길 동아리방 부원증</span><span>시연용</span></header>
+<div class="body"><div class="photo">사진<br>(현장 촬영)</div>
+<div><h2 id="d-name"></h2><p id="d-date"></p><p id="d-time"></p><p id="d-cnt"></p><p>성수동 연무장길</p></div></div>
+<div class="bars" aria-hidden="true"></div>
+</div>
+<div class="paper"><p style="margin:0;text-align:center">입부 신청이 접수되었어요.<br>이 화면은 시연용이라 실제 입장에는 사용할 수 없어요.</p></div>
+<button class="btn alt" type="button" id="again">처음부터 다시 신청하기</button>
+</section>
+
+<p class="demo">대학 팀 프로젝트를 위한 가상 팝업스토어 예약 시안입니다.<br>7조 바른기획길잡이 · 원작 《바른연애 길잡이》</p>
+</main>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var DAYS=['일','월','화','수','목','금','토'];
+var SLOTS=['13:00','14:00','15:00','16:00','17:00','18:00','19:00','20:00'];
+var st={date:null,time:null,n:1};
+function full(d,t){var h=(d*7+parseInt(t,10)*3)%11;return h<2}
+function dateLabel(d){var w=DAYS[new Date(2027,3,d).getDay()];return '4월 '+d+'일 ('+w+')'}
+var dEl=$('dates');
+for(var d=19;d<=30;d++){(function(d){
+var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+b.innerHTML='<b>'+d+'</b><span>'+DAYS[new Date(2027,3,d).getDay()]+'</span>';
+b.onclick=function(){st.date=d;st.time=null;mark(dEl,b);buildTimes();sum()};dEl.appendChild(b)})(d)}
+function mark(box,on){[].forEach.call(box.children,function(c){c.setAttribute('aria-pressed',c===on?'true':'false')})}
+function buildTimes(){var box=$('times');box.hidden=false;box.innerHTML='';$('thint').textContent='회차당 60분이에요. 마감된 시간은 선택할 수 없어요.';
+SLOTS.forEach(function(t){var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+var f=full(st.date,t);b.disabled=f;b.innerHTML='<b>'+t+'</b><span>'+(f?'마감':'예약 가능')+'</span>';
+b.onclick=function(){st.time=t;mark(box,b);sum()};box.appendChild(b)})}
+$('minus').onclick=function(){if(st.n>1){st.n--;cnt()}};
+$('plus').onclick=function(){if(st.n<4){st.n++;cnt()}};
+function cnt(){$('cnt').textContent=st.n+'명';sum()}
+function sum(){$('sum').innerHTML='날짜: '+(st.date?dateLabel(st.date):'선택 전')+'<br>시간: '+(st.time?st.time+' ~ '+(parseInt(st.time,10)+1)+':00':'선택 전')+'<br>인원: '+st.n+'명<br>장소: 성수동 연무장길'}
+$('tel').oninput=function(){var v=this.value.replace(/\D/g,'').slice(0,11);
+this.value=v.length>7?v.slice(0,3)+'-'+v.slice(3,7)+'-'+v.slice(7):v.length>3?v.slice(0,3)+'-'+v.slice(3):v};
+$('submit').onclick=function(){
+var ok=true,name=$('name').value.trim(),tel=$('tel').value;
+$('e-name').textContent=name.length<2?(ok=false,'이름을 2자 이상 입력해 주세요.'):'';
+$('e-tel').textContent=!/^01[016789]-\d{3,4}-\d{4}$/.test(tel)?(ok=false,'휴대전화 번호를 010-0000-0000 형식으로 입력해 주세요.'):'';
+$('e-agree').textContent=!$('agree').checked?(ok=false,'개인정보 수집·이용에 동의해 주세요.'):'';
+if(!st.date||!st.time){ok=false;$('thint').textContent='날짜와 시간을 먼저 골라 주세요.';$('thint').style.color='var(--rose)';(st.date?$('times'):$('dates')).scrollIntoView({block:'center'})}
+if(!ok)return;
+$('d-name').textContent=name;$('d-date').textContent=dateLabel(st.date);$('d-time').textContent=st.time+' 입장 · 60분';$('d-cnt').textContent=st.n+'명';
+$('form').style.display='none';$('done').style.display='block';window.scrollTo(0,0)};
+$('again').onclick=function(){location.reload()};
+sum();
+})();
+</script>
+</body>
+</html>
